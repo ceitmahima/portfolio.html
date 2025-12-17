@@ -1,0 +1,245 @@
+portfolio.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahima R | Portfolio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(120deg, #f8f8f0 0%, #f0f8f0 25%, #e8f5e8 50%, #e0f0e0 75%, #d8e8d8 100%);
+      margin: 0;
+      padding: 0;
+      color: #6b8e23;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      box-shadow: 0 8px 32px rgba(144, 175, 197, 0.15);
+      padding: 32px 24px 24px 24px;
+      border: 1px solid rgba(144, 175, 197, 0.2);
+    }
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+    .profile-img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #8fbc8f;
+      background: #e0f0e0;
+    }
+    .profile-info h1 {
+      margin: 0 0 8px 0;
+      font-size: 2.2em;
+      color: #8fbc8f;
+    }
+    .profile-info h2 {
+      margin: 0 0 12px 0;
+      font-size: 1.2em;
+      color: #6b8e23;
+      font-weight: 400;
+    }
+    .profile-info p {
+      margin: 0;
+      color: #556b2f;
+    }
+    section {
+      margin-bottom: 32px;
+    }
+    h2 {
+      color: #8fbc8f;
+      margin-bottom: 16px;
+      font-size: 1.3em;
+      border-left: 4px solid #8fbc8f;
+      padding-left: 10px;
+      letter-spacing: 1px;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .skill {
+      background: rgba(144, 175, 197, 0.2);
+      color: #6b8e23;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-size: 1em;
+      font-weight: 500;
+      box-shadow: 0 2px 8px rgba(144, 175, 197, 0.1);
+      border: 1px solid rgba(144, 175, 197, 0.3);
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+    .project-card {
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 12px;
+      padding: 18px 16px;
+      box-shadow: 0 2px 8px rgba(144, 175, 197, 0.1);
+      transition: box-shadow 0.2s;
+      border: 1px solid rgba(144, 175, 197, 0.2);
+    }
+    .project-card:hover {
+      box-shadow: 0 6px 24px rgba(144, 175, 197, 0.2);
+    }
+    .project-card h3 {
+      margin: 0 0 8px 0;
+      color: #8fbc8f;
+      font-size: 1.1em;
+    }
+    .project-card p {
+      margin: 0;
+      color: #556b2f;
+      font-size: 0.98em;
+    }
+    .resume-link {
+      display: inline-block;
+      margin-top: 8px;
+      color: #fff;
+      background: #8fbc8f;
+      padding: 10px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.2s;
+      border: 1px solid #6b8e23;
+    }
+    .resume-link:hover {
+      background: #6b8e23;
+      box-shadow: 0 4px 15px rgba(107, 142, 35, 0.4);
+    }
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .contact-list li {
+      margin-bottom: 8px;
+      font-size: 1em;
+      color: #556b2f;
+    }
+    .contact-list a {
+      color: #8fbc8f;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+    .contact-list a:hover {
+      color: #6b8e23;
+      text-decoration: underline;
+    }
+    footer {
+      background: rgba(144, 175, 197, 0.8);
+      color: #fff;
+      text-align: center;
+      padding: 18px 0 12px 0;
+      border-radius: 0 0 16px 16px;
+      margin-top: 32px;
+      font-size: 1em;
+      border-top: 1px solid rgba(144, 175, 197, 0.3);
+    }
+    @media (max-width: 600px) {
+      .container { padding: 12px 2vw; }
+      .profile { flex-direction: column; gap: 12px; align-items: flex-start; }
+      .profile-img { width: 80px; height: 80px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile">
+      <div class="profile-info">
+        <h1>Mahima R</h1>
+        <h2>Aspiring Software Developer</h2>
+        <p>Passionate about building impactful digital solutions and always eager to learn new technologies. I enjoy solving problems and collaborating on creative projects.</p>
+      </div>
+    </div>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">Java</span>
+        <span class="skill">Python</span>
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">Graphic Design (Canva)</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Soft Skills</h2>
+      <div class="skills">
+        <span class="skill">Communication</span>
+        <span class="skill">Multilingual</span>
+        <span class="skill">Interpersonal Skills</span>
+        <span class="skill">Observation</span>
+        <span class="skill">Adaptability</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>BTech Information Technology</h3>
+          <p>KSR College of Engineering (2022-2026)</p>
+        </div>
+        <div class="project-card">
+          <h3>Higher Secondary Education</h3>
+          <p>CSI Girls Higher Secondary School (2021-2022)</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Decision Based Algorithm For Automated Waste Segregation And Management Using Internet of Things</h3>
+          <p>A mini project focused on efficient waste management and segregation leveraging IoT technology for smart monitoring and automation.</p>
+        </div>
+        <div class="project-card">
+          <h3>To-Do App</h3>
+          <p>A task management app built with HTML, CSS, and JavaScript.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resume</h2>
+      <a class="resume-link" href="file:///C:/Users/HP/Downloads/RESUME%20MAHIMA%20CE.pdf" target="_blank">View My Resume</a>
+    </section>
+
+    <section>
+      <h2>Hobbies</h2>
+      <div class="skills">
+        <span class="skill">Video Editing</span>
+        <span class="skill">Content Creation</span>
+        <span class="skill">YouTube Vlogging</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <ul class="contact-list">
+        <li>Email: <a href="mailto:mahimaranu8@gmail.com">mahimaranu8@gmail.com</a></li>
+        <li>Contact: 6369388051</li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/mahima-ranu-990810266" target="_blank">mahima-ranu-990810266</a></li>
+      </ul>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 Mahima R| All rights reserved 
+  </footer>
+</body>
+</html>
